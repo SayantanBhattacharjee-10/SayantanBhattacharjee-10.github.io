@@ -19,8 +19,7 @@
   ![Schematic Layout](rtd_antenna.png)
   ![S-plot](rtd_ant_splot.png)
   ![Gain-plot](rtd_ant_gain.png)
-  ![3D Radiation Pattern](rtd_ant.png)
-
+ 
 ---
 
 ### 2. Quad-Band Microstrip Patch Antenna Design for Multi-Standard Wireless Applications
