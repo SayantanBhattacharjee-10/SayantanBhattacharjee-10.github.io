@@ -12,7 +12,27 @@
 
 ## Featured Projects
 
-### 1. Active Resonant Tunneling Diode Integrated Microstrip Patch Antenna
+### 1. Design and Simulation of a 2.4 GHz Dual-Element Microstrip Patch Antenna Array
+* **Domain:** RF / Microwave Engineering & 2.4 GHz ISM Band
+* **Key Focus:** Combining two patch elements to boost directional gain and a reach a 7.9 dBi realized gain.
+* **Project Visuals:**
+  ![Schematic Layout](layout_array.png)
+  ![S-plot](s_plot_array.png)
+  ![Gain-plot](Screenshot2026-12-18020107.png)
+
+---
+  
+### 2. Design of an E-Slot & DGS based Dual-Band Microstrip Patch Antenna (3.5 GHz/8GHz)
+* **Domain:** RF / Microwave Engineering & Dual-Band Antenna
+* **Key Focus:** Dual Band resonance from a single compact radiator by using E-slot and DGS.
+* **Project Visuals:**
+  ![Schematic Layout](quad-dual.png)
+  ![S-plot](quad-dual_splot.png)
+  ![VSWR-plot](quad-dual-vswr.png)
+
+---
+  
+### 3. Active Resonant Tunneling Diode Integrated Microstrip Patch Antenna
 * **Domain:** RF / Microwave Engineering & 5G Sub-6 GHz Communications
 * **Key Focus:** Active antenna design integrating negative differential resistance (NDR) for gain enhancement.
 * **Project Visuals:**
@@ -22,7 +42,7 @@
  
 ---
 
-### 2. Quad-Band Microstrip Patch Antenna Design for Multi-Standard Wireless Applications
+### 4. Quad-Band Microstrip Patch Antenna Design for Multi-Standard Wireless Applications
 * **Domain:** Antenna Theory & Multi-Standard Wireless Systems
 * **Tools & Substrate:** Ansys HFSS, FR-4 Substrate
 * **Key Innovation:** Successfully excited four distinct resonant frequencies at 2.96 GHz, 3.75 GHz, 5.00 GHz, and 6.83 GHz.
@@ -35,7 +55,7 @@
 
 ---
 
-### 3. Wideband Microstrip Patch Antenna for 5G Sub-6 GHz Applications
+### 5. Wideband Microstrip Patch Antenna for 5G Sub-6 GHz Applications
 * **Domain:** Mid-band 5G Wireless Communication Networks
 * **Tools & Substrate:** Ansoft HFSS, FR-4 Substrate
 * **Key Metrics:** 
@@ -49,7 +69,7 @@
 
 ---
 
-### 4. Radar Pulse Compression & Matched Filtering Simulation
+### 6. Radar Pulse Compression & Matched Filtering Simulation
 * **Domain:** Digital Signal Processing (DSP) & Radar Systems
 * **Tools:** Python, NumPy, Matplotlib
 * **Key Innovation:** Developed a complete DSP simulation to model radar target detection and range estimation. Generated a high-energy Linear Frequency Modulated (LFM) chirp signal adhering to the Nyquist sampling theorem, introduced simulated target echo delays, and flooded the channel with Additive White Gaussian Noise (AWGN) before implementing a time-reversed matched filter using convolution to extract the hidden signal.
@@ -60,7 +80,7 @@
 
 ---
 
-### 5. A High Bandwidth 3.5 GHz Patch Antenna Design Using Precise FR4 Modeling
+### 7. A High Bandwidth 3.5 GHz Patch Antenna Design Using Precise FR4 Modeling
 * **Domain:** RF Engineering & Bandwidth Enhancement for Sub-6 GHz 5G
 * **Tools & Substrate:** Ansys HFSS, FR-4 Substrate
 * **Key Innovation:** Leveraged rigorous analytical modeling and iterative substrate analysis to push standard FR4 capabilities to their limits.
@@ -78,7 +98,7 @@
 
 ---
 
-### 6. Prediction of Security Threats using AI-based Wireless Sensor Network
+### 8. Prediction of Security Threats using AI-based Wireless Sensor Network
 * **Domain:** AI-driven Security Framework for IoT & WSN
 * **Tools:** PyTorch, Time-Series Transformers
 * **Key Innovation:** Built a temporal threat detection pipeline using a custom PyTorch Time-Series Transformer to detect cyber-physical threats in real-time.
@@ -90,7 +110,7 @@
 
 ---
 
-### 7. High-Performance Microstrip Patch Antenna Design on Rogers RT/Duroid 5880
+### 9. High-Performance Microstrip Patch Antenna Design on Rogers RT/Duroid 5880
 * **Domain:** Next-Generation Wireless Systems & Long-Range Communication
 * **Tools & Substrate:** Ansys HFSS, Rogers RT/Duroid 5880 Laminate (tan δ ≈ 0.0009)
 * **Key Innovation:** Minimized substrate losses and maximized overall directivity using low-loss laminates.
@@ -107,7 +127,7 @@
 
 ---
 
-### 8. Design and Iterative Optimization of a 5G Sub-6 GHz Antenna on FR4
+### 10. Design and Iterative Optimization of a 5G Sub-6 GHz Antenna on FR4
 * **Domain:** Cost-Effective, Commercial-Grade Substrate Design
 * **Tools & Substrate:** Ansys HFSS, FR-4 Substrate (tan δ ≈ 0.02)
 * **Key Innovation:** Engineered a well-matched configuration for budget-conscious wireless hardware through careful dimensional tuning and feedline adjustments despite higher dielectric losses.
