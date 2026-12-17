@@ -18,7 +18,7 @@
 * **Project Visuals:**
   ![Schematic Layout](layout_array.png)
   ![S-plot](s_plot_array.png)
-  ![Gain-plot](Screenshot2026-12-18020107.png)
+  ![Gain-plot](real-gain.png)
 
 ---
   
