@@ -42,7 +42,7 @@
 * **Key Metrics:** 
   * **Bandwidth:** 272.5 MHz
   * **VSWR:** 1.36 and 1.02 within the operational band.
-  * **Peak Broadside Gain:** 1.64 dB
+  * **Peak Broadside Gain:** 2.08 dBi
 * **Project Visuals:**
   ![Bandwidth Plot](WB_272_antenna.png)
   ![Return Loss Plot](WB_272_PT2.png)
