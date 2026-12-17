@@ -46,7 +46,7 @@
 * **Project Visuals:**
   ![Bandwidth Plot](WB_272_antenna.png)
   ![Return Loss Plot](WB_272_PT2.png)
-  ![3D Radiation Pattern](WB_structure.png)
+  ![3D Radiation Pattern](WB_272_3D.png)
 
 ---
 
